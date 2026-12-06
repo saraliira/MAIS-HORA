@@ -1,2 +1,3 @@
-# +HORA
-Projeto +Hora desenvolvido em grupo.
+## Produção acadêmica
+
+Participação no desenvolvimento de um artigo científico aprovado.
